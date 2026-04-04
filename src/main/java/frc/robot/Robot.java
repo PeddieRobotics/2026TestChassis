@@ -35,15 +35,7 @@ public class Robot extends TimedRobot {
     public void robotInit() {
         // Instantiate our RobotContainer.    This will perform all our button bindings, and put our
         // autonomous chooser on the dashboard.
-        try {
-            m_robotContainer = new RobotContainer();
-        } catch (IOException e) {
-            // TODO Auto-generated catch block
-            e.printStackTrace();
-        }
-        
-        SmartDashboard.putNumber("Set gyro yaw", 0);
-        SmartDashboard.putBoolean("Click to set gyro yaw", false);
+        m_robotContainer = new RobotContainer();
     }
 
     /**
@@ -65,35 +57,35 @@ public class Robot extends TimedRobot {
     /** This function is called once each time the robot enters Disabled mode. */
     @Override
     public void disabledInit() {
-        LimelightHelpers.SetThrottle(CameraConstants.kBackCamName, 200);
-        LimelightHelpers.SetThrottle(CameraConstants.kRightCamName, 200);
-        LimelightHelpers.SetThrottle(CameraConstants.kLeftCamName, 200);
-        LimelightHelpers.SetThrottle(CameraConstants.kFrontCamName, 200);
+        // LimelightHelpers.SetThrottle(CameraConstants.kBackCamName, 200);
+        // LimelightHelpers.SetThrottle(CameraConstants.kRightCamName, 200);
+        // LimelightHelpers.SetThrottle(CameraConstants.kLeftCamName, 200);
+        // LimelightHelpers.SetThrottle(CameraConstants.kFrontCamName, 200);
     }
 
     @Override
     public void disabledPeriodic() {
-        if (SmartDashboard.getBoolean("Click to set gyro yaw", false)) {
-            double yaw = SmartDashboard.getNumber("Set gyro yaw", 0);
-            Drivetrain.getInstance().setGyro(yaw);
-            SmartDashboard.putBoolean("Click to set gyro yaw", false);
-        }
+        // if (SmartDashboard.getBoolean("Click to set gyro yaw", false)) {
+        //     double yaw = SmartDashboard.getNumber("Set gyro yaw", 0);
+        //     Drivetrain.getInstance().setGyro(yaw);
+        //     SmartDashboard.putBoolean("Click to set gyro yaw", false);
+        // }
     }
 
     /** This autonomous runs the autonomous command selected by your {@link RobotContainer} class. */
     @Override
     public void autonomousInit() {
-        LimelightHelpers.SetThrottle(CameraConstants.kBackCamName, 0);
-        LimelightHelpers.SetThrottle(CameraConstants.kRightCamName, 0);
-        LimelightHelpers.SetThrottle(CameraConstants.kLeftCamName, 0);
-        LimelightHelpers.SetThrottle(CameraConstants.kFrontCamName, 0);
+        // LimelightHelpers.SetThrottle(CameraConstants.kBackCamName, 0);
+        // LimelightHelpers.SetThrottle(CameraConstants.kRightCamName, 0);
+        // LimelightHelpers.SetThrottle(CameraConstants.kLeftCamName, 0);
+        // LimelightHelpers.SetThrottle(CameraConstants.kFrontCamName, 0);
 
-        m_autonomousCommand = m_robotContainer.getAutonomousCommand();
+        // m_autonomousCommand = m_robotContainer.getAutonomousCommand();
 
         // schedule the autonomous command (example)
-        if (m_autonomousCommand != null) {
-            m_autonomousCommand.schedule();
-        }
+        // if (m_autonomousCommand != null) {
+        //     m_autonomousCommand.schedule();
+        // }
     }
 
     /** This function is called periodically during autonomous. */
@@ -110,12 +102,10 @@ public class Robot extends TimedRobot {
             m_autonomousCommand.cancel();
         }
 
-        LimelightHelpers.SetThrottle(CameraConstants.kBackCamName, 0);
-        LimelightHelpers.SetThrottle(CameraConstants.kRightCamName, 0);
-        LimelightHelpers.SetThrottle(CameraConstants.kLeftCamName, 0);
-        LimelightHelpers.SetThrottle(CameraConstants.kFrontCamName, 0);
-        
-        SmartDashboard.putNumber("Test Distance", 0);
+        // LimelightHelpers.SetThrottle(CameraConstants.kBackCamName, 0);
+        // LimelightHelpers.SetThrottle(CameraConstants.kRightCamName, 0);
+        // LimelightHelpers.SetThrottle(CameraConstants.kLeftCamName, 0);
+        // LimelightHelpers.SetThrottle(CameraConstants.kFrontCamName, 0);
     }
 
     /** This function is called periodically during operator control. */

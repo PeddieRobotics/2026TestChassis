@@ -193,8 +193,8 @@ public final class Constants {
             swerveModuleLocations[3]
         );
 
-        public static final double kMaxRotationSpeed = 0.5 * Math.PI;
-        public static final double kMaxFloorSpeed = 4;
+        public static final double kMaxRotationSpeed = (4 / 2) * Math.PI;
+        public static final double kMaxFloorSpeed = 4.3;
     }
 
     public static final class FieldConstants {
