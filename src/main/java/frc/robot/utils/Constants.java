@@ -127,26 +127,50 @@ public final class Constants {
                 / kDriveMotorReduction);
         public static final double kSteerMotorReduction = 18.75;
 
-        public static final double kDriveS = 0.28;
-        public static final double kDriveV = 0.1;
+        // public static final double kDriveS = 0.28;
+        // public static final double kDriveV = 0.1;
+        // public static final double kDriveA = 0.0;
+        // public static final double kDriveP = 0.3;
+        // public static final double kDriveI = 0.0;
+        // public static final double kDriveD = 0.0;
+        // public static final double kDriveFF = 0.0;
+
+        // public static final double kSteerS = 0.16;
+        // public static final double kSteerV = 0.0;
+        // public static final double kSteerA = 0.0;
+        // public static final double kSteerP = 135.0;
+        // public static final double kSteerI = 0.0;
+        // public static final double kSteerD = 7.0;
+        // public static final double kSteerFF = 0.0;
+
+        
+        public static final double kDriveS = 0.0;
+        public static final double kDriveV = 0.0;
         public static final double kDriveA = 0.0;
-        public static final double kDriveP = 0.3;
+        public static final double kDriveP = 0.0;
         public static final double kDriveI = 0.0;
         public static final double kDriveD = 0.0;
         public static final double kDriveFF = 0.0;
 
-        public static final double kSteerS = 0.16;
+        public static final double kSteerS = 0.0;
         public static final double kSteerV = 0.0;
         public static final double kSteerA = 0.0;
-        public static final double kSteerP = 135.0;
+        public static final double kSteerP = 0.0;
         public static final double kSteerI = 0.0;
-        public static final double kSteerD = 7.0;
+        public static final double kSteerD = 0.0;
         public static final double kSteerFF = 0.0;
-
-        public static final double kFrontLeftMagnetOffset = -0.651367;
-        public static final double kFrontRightMagnetOffset = 0.145996;
-        public static final double kBackLeftMagnetOffset = 0.020508;
-        public static final double kBackRightMagnetOffset = -0.222900;
+        // public static final double kFrontLeftMagnetOffset = -0.651367;
+        // public static final double kFrontRightMagnetOffset = 0.145996;
+        // public static final double kBackLeftMagnetOffset = 0.020508;
+        // public static final double kBackRightMagnetOffset = -0.222900;
+        //public static final double kFrontLeftMagnetOffset = -0.143555;
+        //public static final double kFrontRightMagnetOffset = 0.642578;
+        //public static final double kBackLeftMagnetOffset = 0.520996;
+        //public static final double kBackRightMagnetOffset = -0.722168;
+        public static final double kFrontLeftMagnetOffset = 0.354004;
+        public static final double kFrontRightMagnetOffset = 1.142090;
+        public static final double kBackLeftMagnetOffset = 1.049805;
+        public static final double kBackRightMagnetOffset = -0.236816;
     }
 
     public static class DriveConstants {

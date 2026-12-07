@@ -46,7 +46,7 @@ public class RobotContainer {
         drivetrain = Drivetrain.getInstance();
         drivetrain.setDefaultCommand(new SwerveDriveCommand());
         
-        driverOI = DriverOI.getInstance();
+        // driverOI = DriverOI.getInstance();
 
         // turret = Turret.getInstance();
         // turret.setDefaultCommand(new DetermineShooterState());
