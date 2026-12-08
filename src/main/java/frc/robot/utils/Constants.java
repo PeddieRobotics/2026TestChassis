@@ -127,14 +127,15 @@ public final class Constants {
                 / kDriveMotorReduction);
         public static final double kSteerMotorReduction = 18.75;
 
-        // public static final double kDriveS = 0.28;
-        // public static final double kDriveV = 0.1;
-        // public static final double kDriveA = 0.0;
-        // public static final double kDriveP = 0.3;
-        // public static final double kDriveI = 0.0;
-        // public static final double kDriveD = 0.0;
-        // public static final double kDriveFF = 0.0;
+        public static final double kDriveS = 0.28;
+        public static final double kDriveV = 0.1;
+        public static final double kDriveA = 0.0;
+        public static final double kDriveP = 0.3;
+        public static final double kDriveI = 0.0;
+        public static final double kDriveD = 0.0;
+        public static final double kDriveFF = 0.0;
 
+        // Jayden's value
         // public static final double kSteerS = 0.16;
         // public static final double kSteerV = 0.0;
         // public static final double kSteerA = 0.0;
@@ -143,22 +144,15 @@ public final class Constants {
         // public static final double kSteerD = 7.0;
         // public static final double kSteerFF = 0.0;
 
-        
-        public static final double kDriveS = 0.0;
-        public static final double kDriveV = 0.0;
-        public static final double kDriveA = 0.0;
-        public static final double kDriveP = 0.0;
-        public static final double kDriveI = 0.0;
-        public static final double kDriveD = 0.0;
-        public static final double kDriveFF = 0.0;
 
-        public static final double kSteerS = 0.1;
+        public static final double kSteerS = 0.25;
         public static final double kSteerV = 0.0;
         public static final double kSteerA = 0.0;
-        public static final double kSteerP = 0.0;
+        public static final double kSteerP = 42.5;
         public static final double kSteerI = 0.0;
-        public static final double kSteerD = 0.0;
+        public static final double kSteerD = 0.5;
         public static final double kSteerFF = 0.0;
+
         // Jayden's value (true)
         // public static final double kFrontLeftMagnetOffset = -0.651367;
         // public static final double kFrontRightMagnetOffset = 0.145996;
