@@ -14,6 +14,7 @@ import java.util.Optional;
 import edu.wpi.first.math.geometry.Pose2d;
 import edu.wpi.first.math.geometry.Rotation2d;
 import frc.robot.commands.LockDrivetrain;
+import frc.robot.commands.WheelRadiusCharacterization;
 import frc.robot.subsystems.Drivetrain;
 import frc.robot.subsystems.Limelight;
 import frc.robot.subsystems.LimelightBack;
@@ -31,10 +32,12 @@ public class DriverOI {
         Trigger psButton = new JoystickButton(controller, PS4Controller.Button.kPS.value);
         psButton.onTrue(new InstantCommand(() -> Drivetrain.getInstance().setGyro(0)));
 
+        Trigger circle = new JoystickButton(controller, PS4Controller.Button.kCircle.value);
+        circle.onTrue(new WheelRadiusCharacterization());
+
         // DO NOT BIND: USED FOR ROTATION OF DRIVETRAIN
         @SuppressWarnings("unused")
         Trigger L2Trigger = new JoystickButton(controller, PS4Controller.Button.kL2.value);
-
         // DO NOT BIND: USED FOR ROTATION OF DRIVETRAIN
         @SuppressWarnings("unused")
         Trigger R2Trigger = new JoystickButton(controller, PS4Controller.Button.kR2.value);

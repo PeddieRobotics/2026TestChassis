@@ -120,7 +120,8 @@ public final class Constants {
         public static final double kTurnMotorCurrentLimit = 40.0;
 
 
-        public static final double kWheelDiameterIn = 2 * (1.9367026923287955);
+        // public static final double kWheelDiameterIn = 2 * (1.9367026923287955);
+        public static final double kWheelDiameterIn = 2 * 1.8617702052409695;
         public static final double kDriveMotorReduction = 7.13; // placeholder
 
         public static final double kDriveEncoderVelocityFactor = (Math.PI * Units.inchesToMeters(kWheelDiameterIn)

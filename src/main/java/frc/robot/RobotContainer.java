@@ -15,6 +15,7 @@ import edu.wpi.first.wpilibj.smartdashboard.SmartDashboard;
 import edu.wpi.first.wpilibj2.command.Command;
 import edu.wpi.first.wpilibj2.command.InstantCommand;
 import frc.robot.commands.SwerveDriveCommand;
+import frc.robot.commands.WheelRadiusCharacterization;
 import frc.robot.subsystems.Drivetrain;
 import frc.robot.subsystems.Flywheel;
 import frc.robot.subsystems.Hopper;
@@ -44,9 +45,9 @@ public class RobotContainer {
         // SmartDashboard.putNumber("Test Rad. Vel.", 0);
 
         drivetrain = Drivetrain.getInstance();
-        drivetrain.setDefaultCommand(new SwerveDriveCommand());
+        drivetrain.setDefaultCommand(new SwerveDriveCommand());        
         
-        // driverOI = DriverOI.getInstance();
+        driverOI = DriverOI.getInstance();
 
         // turret = Turret.getInstance();
         // turret.setDefaultCommand(new DetermineShooterState());
