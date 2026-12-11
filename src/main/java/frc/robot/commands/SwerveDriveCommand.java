@@ -25,10 +25,10 @@ public class SwerveDriveCommand extends Command {
     @Override
     public void execute() {
         Translation2d translation = driverOI.getSwerveTranslation();
+        SmartDashboard.putNumber("commandedVelocity", driverOI.getSwerveTranslation().getNorm());
         double rotation = driverOI.getRotation();
         drivetrain.drive(translation, rotation, true, null);
         SmartDashboard.putNumber("currentVelocity", drivetrain.getDrivetrainCurrentVelocity());
-        SmartDashboard.putNumber("commandedVelocity", 0);
     }
 
     @Override

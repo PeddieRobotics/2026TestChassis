@@ -124,7 +124,7 @@ public class Drivetrain extends SubsystemBase {
 
         fusedOdometry = new Field2d();
         SmartDashboard.putData("Fused Odometry", fusedOdometry);
-        
+        currentTranslationBlue = new Translation2d(0,0);
         initializeLogEntries();
     }
     
@@ -372,6 +372,7 @@ public class Drivetrain extends SubsystemBase {
 
     @Override
     public void periodic() {
+        SmartDashboard.putNumber("Desired Speed", getCurrentTranslationBlue().getNorm());
         updateModulePositions();
         updateOdometry();
 
